@@ -9,5 +9,5 @@ libm = "0.2.11"
 
 [dev-dependencies]
 rstest = "0.29.0"
-approx = "0.5.1"
+approx = "0.7.0"
 rand = "0.10.1"
