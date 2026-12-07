@@ -33,6 +33,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "approx"
+version = "0.7.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b26ef1abb587d09002f7f3167b3fffc877cbcbb4639fb6c1a701579b4510757a"
+dependencies = [
+ "paste",
+]
+
+[[package]]
 name = "arc-swap"
 version = "1.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -376,7 +385,7 @@ source = "git+https://github.com/Rust-GPU/Rust-CUDA?branch=main#103a8d56935c4e08
 dependencies = [
  "bitflags",
  "cuda_std_macros",
- "glam 0.30.10",
+ "glam 0.34.3",
  "half",
  "paste",
  "vek",
@@ -643,7 +652,6 @@ version = "0.30.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "19fc433e8437a212d1b6f1e68c7824af3aed907da60afa994e7f542d18d12aa9"
 dependencies = [
- "bytemuck",
  "libm",
 ]
 
@@ -653,6 +661,7 @@ version = "0.34.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "627003914c6057c9c8f0832ee4f870b5a4f599d0cfa83f4072675114860cd0ff"
 dependencies = [
+ "bytemuck",
  "libm",
 ]
 
@@ -1547,7 +1556,7 @@ dependencies = [
 name = "shared"
 version = "0.1.0"
 dependencies = [
- "approx",
+ "approx 0.7.0",
  "libm",
  "rand 0.10.4",
  "rstest",
@@ -1819,7 +1828,7 @@ version = "0.17.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "25215c4675beead435b254fc510932ff7f519cbc585b1b9fe2539ee9f20ca331"
 dependencies = [
- "approx",
+ "approx 0.5.1",
  "num-integer",
  "num-traits",
  "rustc_version",
