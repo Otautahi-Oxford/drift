@@ -36,12 +36,12 @@ module-name = "drift.drift_rs"
 
 [dependency-groups]
 dev = [
-    "basedpyright==1.40.2",
+    "basedpyright==1.40.3",
     "maturin[zig]==1.16.0",
     "pytest>=8.3.5",
     "pytest-cov>=5.0.0",
-    "pyrefly==1.5.0",
-    "ruff==0.17.6",
+    "pyrefly==1.5.3",
+    "ruff==0.17.8",
     "ty==0.0.108",
 ]
 
